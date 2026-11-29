@@ -162,3 +162,14 @@ Contributions that improve tasks, configs, or the harness are welcome.
 Original Interaction Bench code and benchmark material use **Apache-2.0**. Third-party application source, assets, and trademarks retained or executed by tasks keep their own terms.
 
 See [LICENSE](LICENSE), [NOTICE](NOTICE), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+---
+
+## Fork notice
+
+This repository is a fork of [eval-sys/ibench](https://github.com/eval-sys/ibench) (Interaction Bench). The README above is the upstream README, unchanged.
+
+- **Upstream:** eval-sys/ibench. Copyright is held by LobeHub LLC and IBench contributors (see `NOTICE`).
+- **Licence:** Apache-2.0, as upstream. Third-party material in tasks keeps its own terms (see `THIRD_PARTY_NOTICES.md`).
+- **What differs:** nothing except this notice. On 2026-11-29 GitHub's compare view showed this fork identical to upstream `main`.
+- **Where to report problems:** report bugs, task issues and security problems to the upstream project.
